@@ -59,15 +59,19 @@ table {
 	margin: 0 auto;
 }
 
-h1{
-	background-color: peachpuff;
-}
-
 .nav{
 	background-color: palevioletred;
+	display: flex;
+	justify-content: center;
 }
 
 .nav li{
-	display: flexbox;
+	color: sienna;
+	background-color: mistyrose;
+	text-align: center;
+}
 
+h1{
+	background-color: peachpuff;
+	color: darkslateblue;
 }
