@@ -53,25 +53,24 @@ table {
 
 
 
-
-.wrapper{
+/* .wrapper{
 	background-color: slateblue;
-	margin: 0 auto;
+	/* margin: 0 auto; */
 }
 
 .nav{
 	background-color: palevioletred;
-	display: flex;
-	justify-content: center;
+	/* display: flex;
+	justify-content: center; */
 }
 
 .nav li{
 	color: sienna;
 	background-color: mistyrose;
-	text-align: center;
+	/* text-align: center; */
 }
 
 h1{
 	background-color: peachpuff;
 	color: darkslateblue;
-}
+} */ 
