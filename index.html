@@ -23,8 +23,6 @@
 
 <!-- https://www.youtube.com/watch?v=ZPMtug9qExk, I started watching this because i felt like i needed some hand holding. its doing the css and html at the same time, so its a bit confusing -->
 
-        <header>
-
             <!-- <nav class="nav">
                 <ul>
                     <li><a class="link"></a> Home </li>
@@ -36,7 +34,7 @@
                 </ul> -->
 
  <!-- I was looking for help making the search bar, and found this: https://www.w3schools.com/howto/howto_css_searchbar.asp I'm going to paste in what they had and edit it to match what I need. -->
-
+                <img src="images/logo.png" alt="a yellow logo with three stars">
 
                 <nav class="topnav">
                     <a class="active" href="#home">Home</a>
@@ -49,20 +47,26 @@
 
                 <!-- <form id="search" action="search"></form> -->
 
-
-
 <!-- 29/11 I'm back. Did not meet my goal yesterday lol. Husband and the oldest kid are both sick. Thankfully the baby isnt. Accepting hope and prayers at this time. -->
- 
+     <header>
          <h1>Welcome to Three Star Media</h1>
             <!-- <img src="images/main-banner.jpg" alt="a modern looking office"> -->
-             <img src="images/main-banner.jpg">
+             <img src="images/main-banner.jpg" alt="a bright modern office">
+             <button type="button">Connect with us</button>
+        </header>
 
 <!-- I'm honestly confused about which box I should be using for any of these. <div> <artcile> <section>? -->
 <!-- I asked the copilot chat: when should i put things in <div> and when should i put things in <article> and it explained: "In index.html, the “About Us” section is more like a page section than an independent article Simple rule
 <div>: “I need a generic container.”
 <article>: “This is a complete, reusable piece of content.”
 <section>: “This is a major section of the page.”
-<nav>: “This contains links used for navigation.”" So I'm going to change what I had written below.-->
+<nav>: “This contains links used for navigation.”" So I'm going to change what I had written below. 
+DIV= Big box
+Section= Section of a website (ie about us section) 
+
+
+
+Artcile= a place to put paragraphs of text-->
 
              <!-- <article>
                 <h2>About Us</h2>
@@ -71,9 +75,12 @@
              </article> -->
 
              <section>
+
                 <h2>About Us</h2>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere officiis praesentium voluptatem ipsam voluptate, omnis, exercitationem distinctio neque sint placeat commodi natus ex incidunt pariatur nobis earum. Esse, fugiat iusto.</p>
-                <img src="images/about-us.jpg">
+                    <article>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere officiis praesentium voluptatem ipsam voluptate, omnis, exercitationem distinctio neque sint placeat commodi natus ex incidunt pariatur nobis earum. Esse, fugiat iusto.</p>
+                             <img src="images/about-us.jpg">
+                                </article>
              </section>
 
 <!-- that note about the sections made something click. I wrote out on a piece of paper, all the sections until "our vision. now im going to hopefully get all that done, the only complex thing then is the form at the bottom of the page. im going to ask my study group about the web responsivenss this week because i feel like thats mainly a css thing? anyway i dont want that aspect to hold me back so im going to bulldoze ahead and edit later. " -->
@@ -144,7 +151,7 @@
 
              <section>
 
- <!-- should i be putting the headings in their own divs for css decorating ease? probably. *note to self: go abck and fix that for the ones that aren't on images* -->
+ <!-- should i be putting the headings in their own divs for css decorating ease? probably. *note to self: go back and fix that for the ones that aren't on images* -->
 
                 <div>
                     <h2>Our Team</h2>
@@ -180,27 +187,24 @@
                 <div>
                     <h3>Send us a message</h3>
                 
-                <label for="name">Your Name</label>
-
-               <br>
-
-               <input 
-                    id="name" 
-                     type="text" 
-                     name="your name" 
-                     placeholder="" 
-                     required class="contact-box">
+                        <label for="name">Your Name</label>
+                            <input id="name" type="text" name="your name" 
+                                     placeholder="" 
+                                    required class="contact-box">
                <br>
 
                <!-- Your Email -->
                <label for="email">Your Email</label>
+
                     <br>
+
                 <input 
                     id="email" 
                      type="email" 
                      name="your email" 
                      placeholder="" 
-                     required class="contact-box">     
+                     required class="contact-box"> 
+
                     <br>
 
                <!-- Your Message -->   
@@ -212,19 +216,28 @@
                             placeholder="" 
                             required class="contact-box"
                         ></textarea>
-                    <br>               
+
+                    <br>
+
                 </div>
+
+<!-- Now that I'm on a roll and am feeling more confident, I'm going to go back to the begining, comment out all of the old stuff and start fresh -->
 
                 <!-- Location -->
 <!-- Embed Map -->
 
             </section>
 
-        </header>
+        
 
 
+<!-- the footer needs a copy right symbol, and the images credit has a link to unsplash.oh my gosh i just noticed literally everything i just wrote is in a header. -->
 
+           <footer>
+                <p>&copy; Three Star Media 2020</p>
+                <p>All images are taken from <a href="https://unsplash.com/">Unsplash</a> </p>
 
+           </footer>
 
 
      </div>
