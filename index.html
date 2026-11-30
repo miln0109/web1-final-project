@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/main.css">
     <title>Final Project</title>
-    <!-- here i go. i'm nervous to start, and i feel the pressure. I know a week should be enough time, but I'd love to have so many weeks. -->
-     <!-- My plan is to start at the top and work my way down, I've sketcched out how many boxes i think the first section should have and ill use that to test the waters and get the flow going. -->
+
+<!-- here i go. i'm nervous to start, and i feel the pressure. I know a week should be enough time, but I'd love to have so many weeks. -->
+<!-- My plan is to start at the top and work my way down, I've sketcched out how many boxes i think the first section should have and ill use that to test the waters and get the flow going. -->
 
 </head>
 
@@ -18,7 +19,7 @@
 
      <div class="wrapper">
 
-<!-- thank goodness i have my midterm, because all of a sudden i dont remember how to make an html structure. -->
+<!-- thank goodness i have my midterm, and my original html assignment because all of a sudden i dont remember how to make an html structure. -->
 
 <!-- https://www.youtube.com/watch?v=ZPMtug9qExk, I started watching this because i felt like i needed some hand holding. its doing the css and html at the same time, so its a bit confusing -->
 
@@ -33,21 +34,21 @@
                     <li><a class="link"></a>Contact</li>
                     <li><a class="link"></a>Search</li>
                 </ul> -->
+
  <!-- I was looking for help making the search bar, and found this: https://www.w3schools.com/howto/howto_css_searchbar.asp I'm going to paste in what they had and edit it to match what I need. -->
 
 
-                <div class="topnav">
+                <nav class="topnav">
                     <a class="active" href="#home">Home</a>
                     <a href="#about">About Us</a>
                     <a href="#sources">Sources</a>
                     <a href="#team">Team</a>
                     <a href="#contact">Contact</a>
                     <input type="text" placeholder="Search..">
-                </div>
-                <!-- <form id="search" action="search"> -->
+                </nav>
 
-                </form>
-            </nav>
+                <!-- <form id="search" action="search"></form> -->
+
 
 <!-- 29/11 I'm back. Did not meet my goal yesterday lol. Husband and the oldest kid are both sick. Thankfully the baby isnt. Accepting hope and prayers at this time. -->
  
@@ -55,6 +56,24 @@
             <!-- <img src="images/main-banner.jpg" alt="a modern looking office"> -->
              <img src="images/main-banner.jpg">
 
+<!-- I'm honestly confused about which box I should be using for any of these. <div> <artcile> <section>? -->
+<!-- I asked the copilot chat: when should i put things in <div> and when should i put things in <article> and it explained: "In index.html, the “About Us” section is more like a page section than an independent article Simple rule
+<div>: “I need a generic container.”
+<article>: “This is a complete, reusable piece of content.”
+<section>: “This is a major section of the page.”
+<nav>: “This contains links used for navigation.”" So I'm going to change what I had written below.-->
+
+             <!-- <article>
+                <h2>About Us</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni doloremque a quam laudantium delectus quos dolor iusto ducimus. Accusamus omnis quas dolorem nobis autem reiciendis dolores quo a eos doloribus.</p>
+                <img src="images/about-us.jpg">
+             </article> -->
+
+             <section>
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere officiis praesentium voluptatem ipsam voluptate, omnis, exercitationem distinctio neque sint placeat commodi natus ex incidunt pariatur nobis earum. Esse, fugiat iusto.</p>
+                <img src="images/about-us.jpg">
+             </section>
 
         </header>
 
