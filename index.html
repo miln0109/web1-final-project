@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/main.css">
-    <title>Final Project</title>
+    <title>Three Star Media</title>
 
     <!-- here i go. i'm nervous to start, and i feel the pressure. I know a week should be enough time, but I'd love to have so many weeks. -->
     <!-- My plan is to start at the top and work my way down, I've sketcched out how many boxes i think the first section should have and ill use that to test the waters and get the flow going. -->
@@ -18,7 +18,7 @@
     <!-- top of the website, h1, nav, ul, search bar -->
 
     <div class="wrapper">
-
+            <header class="header">
         <!-- thank goodness i have my midterm, and my original html assignment because all of a sudden i dont remember how to make an html structure. -->
 
         <!-- https://www.youtube.com/watch?v=ZPMtug9qExk, I started watching this because i felt like i needed some hand holding. its doing the css and html at the same time, so its a bit confusing -->
@@ -34,25 +34,27 @@
             </ul> -->
 
         <!-- I was looking for help making the search bar, and found this: https://www.w3schools.com/howto/howto_css_searchbar.asp I'm going to paste in what they had and edit it to match what I need. -->
+        <div class="topnav">
         <img src="images/logo.png" alt="a yellow logo with three stars">
 
         <nav class="topnav">
-            <a class="active" href="#home">Home</a>
+            <a class="active" class="yellow-button" href="#home">Home</a>
             <a href="#about">About Us</a>
             <a href="#sources">Sources</a>
             <a href="#team">Team</a>
             <a href="#contact">Contact</a>
             <input type="text" placeholder="Search..">
         </nav>
+        </div>
 
         <!-- <form id="search" action="search"></form> -->
 
         <!-- 29/11 I'm back. Did not meet my goal yesterday lol. Husband and the oldest kid are both sick. Thankfully the baby isnt. Accepting hope and prayers at this time. -->
-        <header>
-            <h1>Welcome to Three Star Media</h1>
+        
+            <h1>Welcome to Three Star Media class</h1>
             <!-- <img src="images/main-banner.jpg" alt="a modern looking office"> -->
-            <img src="images/main-banner.jpg" alt="a bright modern office">
-            <button type="button">Connect with us</button>
+            <img src="images/main-banner.jpg" alt="a brightly lit, modern office">
+            <button class="yellow-button" type="button">Connect with us</button>
         </header>
 
         <!-- I'm honestly confused about which box I should be using for any of these. <div> <artcile> <section>? -->
@@ -72,7 +74,7 @@
         </article> -->
 
         <div>
-            <article>
+            <article class="about-us">
                 <h2>About Us</h2>
                 <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facere officiis praesentium voluptatem ipsam voluptate, omnis, exercitationem distinctio neque sint placeat commodi natus ex incidunt pariatur nobis earum. Esse, fugiat iusto.</p>
                 <img src="images/about-us.jpg" alt="a ping pong table in an office">
@@ -83,50 +85,50 @@
 
         <!-- Our Services -->
 
-        <section>
+        <section class="our-services">
 
             <div>
 
                 <h2>Our Services</h2>
 
                 <!-- Digital Transformations -->
-                <article>
+                <article class="digital-transformation">
                     <img src="images/digital.jpg" alt="a worker holding a phone sitting at a desk working on a laptop">
                     <h3>Digital Transformation</h3>
                     <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus deserunt aperiam dolore culpa exercitationem soluta, magnam cupiditate? Fugit ipsum mollitia non et possimus a repellendus assumenda, hic voluptatum cum accusantium!</p>
-                    <button type="button">Digital Plans</button>
+                    <button type="button" class="black-button">Digital Plans</button>
                 </article>
                 
                 <!-- Marketing -->
-                <article>
+                <article class="marketing">
                     <img src="images/marketing.jpg" alt="an open laptop displaying graphs on a laptop stand">
                     <h3>Marketing</h3>
                     <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cumque adipisci consequatur quod inventore repellat velit ipsum minima dignissimos pariatur suscipit. Dolores ullam modi rerum ex veniam architecto vero ipsa voluptatem?</p>
-                    <button type="button">Marketing Plans</button>
+                    <button type="button" class="black-button">Marketing Plans</button>
                 </article>
 
                 <!-- Video Production -->
-                <article>
+                <article class="video-production">
                     <img src="images/video.jpg" alt="a person holding a mobile phone showing Youtubes logo">
                     <h3>Video Production</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis ea voluptate ipsum amet quisquam eum repellat debitis, necessitatibus veniam suscipit voluptatum doloribus non, sunt ut quia quis fugit id sapiente.</p>
-                    <button type="button">Video Plans</button>
+                    <button type="button" class="black-button">Video Plans</button>
                 </article>
 
                 <!-- Web Development -->
-                <article>
+                <article class="web-development">
                     <img src="images/web.jpg" alt="a mobile phone on top of an opent notebook with a pen">
                     <h3>Web Develpoment</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos voluptate enim quae odio iste provident obcaecati ipsa perferendis deleniti voluptatum dolorem necessitatibus tempore vel fuga illo ratione, magni, temporibus repellat?</p>
-                    <button type="button">Web Plans</button>
+                    <button type="button" class="black-button">Web Plans</button>
                 </article>
 
                 <!-- Print -->
-                <article>
+                <article class="print">
                     <img src="images/print.jpg" alt="a city street with with newspaper boxes">
                     <h3>Print</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere nisi et, officiis voluptatibus dignissimos earum ad nam eum animi enim error! Animi fugiat eum soluta eveniet porro quam cum quas.</p>
-                    <button type="button">Print Plans</button>
+                    <button type="button" class="black-button">Print Plans</button>
                 </article>
 
             </div>
@@ -135,11 +137,11 @@
 
         <!-- Our Vision -->
 
-        <section>
+        <section class="our vision">
             <h2>Our Vision</h2>
             <img src="images/vision.jpg" alt="a blue background with paper boats">
             <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti distinctio, quidem omnis, aliquid ab quae officiis consectetur tenetur vitae inventore dolore quisquam dolorum! Qui, ducimus magnam quia perferendis voluptate nesciunt.</p>
-            <button type="button">Learn More</button>
+            <button type="button" class="learn-more">Learn More</button>
 
 
         </section>
@@ -150,11 +152,11 @@
 
             <!-- should i be putting the headings in their own divs for css decorating ease? probably. *note to self: go back and fix that for the ones that aren't on images* -->
 
-            <div>
+            <div class="our-team">
                 <h2>Our Team</h2>
             </div>
                 
-            <div>
+            <div class="team-members">
                 <img src="images/john.jpg" alt="an image of John Doe, CEO">
                 <h3>John Doe</h3>
                 <h4>CEO and CO-Owner</h4>
@@ -162,7 +164,7 @@
                 <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci inventore officiis, tempore quod suscipit voluptatum quaerat voluptatem rem dolorum at perferendis temporibus quasi, odit nobis architecto magni quo, exercitationem voluptatibus!</p>
             </div>
 
-            <div>
+            <div class="team-members"
                 <img src="images/bob.jpg" alt="an image of Bob Rite, CFO ">
                 <h3>Bob Rite</h3>
                 <h4>CEO and CO-Owner</h4>
@@ -173,7 +175,7 @@
         </section>
 
         <!--Contact Us  -->
-        <section>
+        <section class="contact-box">
 
             <h2>Contact Us</h2>
 
@@ -213,7 +215,7 @@
                 ></textarea>
 
                 <br>
-                <button type="button">Send</button>
+                <button type="button" class="send-button">Send</button>
 
                 <!-- Location -->
 
@@ -221,6 +223,8 @@
 
                 <!-- Embed Map -->
                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d22431.590952999264!2d-75.79434912568361!3d45.349844399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e0!3m2!1sen!2sca!4v1796056381493!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                
+                <div class="grid">
 
                 <h3> Hours of Operation</h3>
                 <!--Table needs 2 columns, three rose -->
@@ -243,6 +247,9 @@
                     </tbody>
 
                 </table>
+
+                </div>
+
             </div>
             <!-- At this point I prompted the ai: "do not change the code, adjust only the indentaions" -->
             <!-- Now that I'm on a roll and am feeling more confident, I'm going to go back to the begining, comment out all of the old stuff and start fresh -->
@@ -253,7 +260,7 @@
 
         <!-- the footer needs a copy right symbol, and the images credit has a link to unsplash.oh my gosh i just noticed literally everything i just wrote is in a header. -->
 
-        <footer>
+        <footer class="footer">
             <p>&copy; Three Star Media 2020</p>
             <p>All images are taken from <a href="https://unsplash.com/">Unsplash</a> </p>
 
