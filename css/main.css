@@ -1,0 +1,76 @@
+/* I'm going to start by resetting the css. here i gooooo */
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* ahh a nice blank reset. */
+
+/* &#x1F50D is the code for the maginfiying glass html entity from unicode. did you know that they are the governing body of emojis and that anyone can submit proposals for emojis? i learned that in my gen ed. */
+
+/* it seems that i am again nervous to begin lol... i just need to get going itll be fine. ill start from the top down and then its a lot of repetitions, and the media queries will be so simple! I already have a reference for the hero image, <div class="hero-image">
+  <div class="hero-text">
+    <h1>I am John Doe</h1>
+    <p>And I'm a Photographer</p>
+    <button>Hire me</button>
+  </div>
+</div>
+Ill take that code and edit the keywords to fit my own html like i did with the nav search bar for the html.
+Notes for quick refrence:
+The maximum width of the container is 1200px
+min-width media query for the screen size of 760px
+Hex values #c78c06, #ffe6ac, #222
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right
+.triangle-right {
+	width: 0;
+	height: 0;
+	border-top: 25px solid transparent;
+	border-left: 50px solid #555;
+	border-bottom: 25px solid transparent;
+}*/
+
+
