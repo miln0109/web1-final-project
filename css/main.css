@@ -53,13 +53,15 @@ table {
 /* &#x1F50D is the code for the maginfiying glass html entity from unicode. did you know that they are the governing body of emojis and that anyone can submit proposals for emojis? i learned that in my gen ed. */
 
 /* it seems that i am again nervous to begin lol... i just need to get going itll be fine. ill start from the top down and then its a lot of repetitions, and the media queries will be so simple! I already have a reference for the hero image, <div class="hero-image">
-  <div class="hero-text">
+ 
+<div class="hero-text">
     <h1>I am John Doe</h1>
     <p>And I'm a Photographer</p>
     <button>Hire me</button>
   </div>
 </div>
 Ill take that code and edit the keywords to fit my own html like i did with the nav search bar for the html.
+****what is the outline bleed in css****?????
 Notes for quick refrence:
 The maximum width of the container is 1200px
 min-width media query for the screen size of 760px
@@ -71,6 +73,62 @@ https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-ri
 	border-top: 25px solid transparent;
 	border-left: 50px solid #555;
 	border-bottom: 25px solid transparent;
-}*/
 
+	https://www.w3schools.com/css/css_font_size.asp (because I hate doing maths, Im going to use this as a guide. using the 16px as the guide for the main of the fonts and then using the rem units it suggests for the rest of the webpage.
+  font-size: 16px; 
+h1 {
+  font-size: 2.5rem; * 2.5 * 16 = 40px *
+h2 
+  font-size: 1.875rem; * 1.875 * 16 = 30px *
+p 
+  font-size: 1rem; * 1 * 16 = 16px *
+*/
 
+/* ***********************
+        Main Styles
+************************ */
+
+.wrapper{
+	background-color: #fff;
+}
+
+body{	
+	font-family: "open-sans",sans-serif;
+	font-size: 16px;
+}
+
+header{
+	background-color: #222;
+}
+
+.topnav{
+	display: flex;
+	/* flex-direction: column; */
+	background-color: #c78c06;
+	text-decoration: none;
+}
+
+h1{
+	font-family: "open-sans", sans-serif;
+	
+}
+
+h1 :hover{
+
+}
+
+.about-us{
+	background-color: #ffe6ac;
+	display: flex;
+	flex-direction: row-reverse;
+
+	
+}
+
+h2{
+	font-size 36px;
+	font-weight: bold;
+	text-align: center;
+	padding: 10px;
+}
+	
