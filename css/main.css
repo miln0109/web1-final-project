@@ -50,90 +50,9 @@ table {
 
 /* ahh a nice blank reset. */
 
-/* &#x1F50D is the code for the maginfiying glass html entity from unicode. did you know that they are the governing body of emojis and that anyone can submit proposals for emojis? i learned that in my gen ed. */
+/* So my css, was just so messy already, and it had been so long since I'd worked on anything that I wanted just a fresh blank slate. I will be c/p'ting from what i cut as it arrises. My previous versions are in git.  */
 
-/* it seems that i am again nervous to begin lol... i just need to get going itll be fine. ill start from the top down and then its a lot of repetitions, and the media queries will be so simple! I already have a reference for the hero image, <div class="hero-image">
- 
-<div class="hero-text">
-    <h1>I am John Doe</h1>
-    <p>And I'm a Photographer</p>
-    <button>Hire me</button>
-  </div>
-</div>
-Ill take that code and edit the keywords to fit my own html like i did with the nav search bar for the html.
-****what is the outline bleed in css****?????
-Notes for quick refrence:
-The maximum width of the container is 1200px
-min-width media query for the screen size of 760px
-Hex values #c78c06, #ffe6ac, #222
-https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right
-.triangle-right {
-	width: 0;
-	height: 0;
-	border-top: 25px solid transparent;
-	border-left: 50px solid #555;
-	border-bottom: 25px solid transparent;
-
-	https://www.w3schools.com/css/css_font_size.asp (because I hate doing maths, Im going to use this as a guide. using the 16px as the guide for the main of the fonts and then using the rem units it suggests for the rest of the webpage.
-  font-size: 16px; 
-h1 {
-  font-size: 2.5rem; * 2.5 * 16 = 40px *
-h2 
-  font-size: 1.875rem; * 1.875 * 16 = 30px *
-p 
-  font-size: 1rem; * 1 * 16 = 16px *
-*/
-
-
-
-
-
-/* *********************************************
+	/* *************************************************************************
         		Main Styles
-*********************************************** */
+******************************************************************************** */
 
-.wrapper{
-	background-color: #fff;
-}
-
-body{	
-	font-family: "open-sans",sans-serif;
-	font-size: 16px;
-}
-
-header{
-	background-color: #222;
-}
-
-.topnav{
-	display: flex;
-	/* flex-direction: column; */
-	background-color: #c78c06;
-	text-decoration: none;
-}
-
-h1{
-	font-family: "open-sans", sans-serif;
-	
-}
-
-h1 :hover{
-
-}
-
-.about-us {
-	background-color: #ffe6ac;
-	display: flex;
-	flex-direction: row-reverse;
-
-	
-}
-
-h2{
-	font-size 36px;
-	font-weight: bold;
-	text-align: center;
-	padding: 10px;
-}
-	/* 08/12 Oh hi code, glad to see you're exactly where I left you almost a week ago. Wouldn't it be grand if I got some more done so that tomorrow in class I'd be able to trouble shoot, and have something meaningful to contirbute to discussions? Let's see if we can make that goal a reality shall we?   */
-	/* Plan: I'm tempted to comment out everything previous and start fresh. But i think im going to try to just power through and keep going, not even check for mistakes. just get stuff down and  then be able to tinker with it for the next week. After thursday this will be one of two projects I'm still working on, so i'll be able to devote more time to it.*/
