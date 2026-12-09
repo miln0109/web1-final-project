@@ -52,7 +52,37 @@ table {
 
 /* So my css, was just so messy already, and it had been so long since I'd worked on anything that I wanted just a fresh blank slate. I will be c/p'ting from what i cut as it arrises. My previous versions are in git.  */
 
-	/* *************************************************************************
+/* *******************************************************************************
         		Main Styles
 ******************************************************************************** */
 
+.grid{
+	display: flex;
+	flex-direction: column;
+}
+
+.grid table{
+	width: 100%;
+}
+
+.grid th{
+	background-color: #ffe6ac;
+	text-align: left;
+	border-top: #222;
+	border-bottom: #222;
+}
+
+.grid tr{
+	text-align: left;
+	border: #222;
+}
+
+.footer {
+	background-color: #222;
+	color: #c78c06 ;
+/* make the link always orange */
+}
+
+.footer a {
+	color:#c78c06
+}
