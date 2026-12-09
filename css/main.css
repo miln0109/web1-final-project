@@ -53,12 +53,17 @@ table {
 /* So my css, was just so messy already, and it had been so long since I'd worked on anything that I wanted just a fresh blank slate. I will be c/p'ting from what i cut as it arrises. My previous versions are in git.  */
 
 /* *******************************************************************************
-        		Main Styles
+        							Main Styles
 ******************************************************************************** */
 
+
+/* *******************************************************************************
+        							Hours of Operation
+******************************************************************************** */
 .grid{
 	display: flex;
 	flex-direction: column;
+	flex-flow: wrap;
 }
 
 .grid table{
@@ -68,21 +73,29 @@ table {
 .grid th{
 	background-color: #ffe6ac;
 	text-align: left;
-	border-top: #222;
-	border-bottom: #222;
+	border-top: .5px #222 solid;
+	border-bottom: .5px #222 solid;
+}
+
+.grid td{
+	text-align: left;
+	border: .5px #222 solid;
 }
 
 .grid tr{
 	text-align: left;
-	border: #222;
+	border: .5px #222 solid;
 }
+											/* the line in the middle is not working */
 
+/* *******************************************************************************
+        							Footer
+******************************************************************************** */
 .footer {
 	background-color: #222;
-	color: #c78c06 ;
-/* make the link always orange */
+	color: #c78c06;
 }
-
+/* maybe there needs more gap between the <p> */
 .footer a {
-	color:#c78c06
+	color:#c78c06;
 }
