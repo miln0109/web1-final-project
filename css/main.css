@@ -57,6 +57,22 @@ table {
 ******************************************************************************** */
 
 
+/* Hello! Baby is at my sisters, kid is at my BFF's, husband is out doing a Dune marathon, its just me and loenly me working away now. Everything takes so gosh darn long. Is it because I'm already to old to be learning new tricks quickly? Is it because I'm sleep deprevied from having a baby? Has my sweater been inside out all morning and no one told me? Anyway. Picking up where I left off, I continue to crawl upwards. Its time to put my big girl pants on and just do it. Nike. Micheal Scott. */
+
+/* *******************************************************************************
+        							Location
+******************************************************************************** */
+.location{
+	display: flex;
+	flex-direction: column;
+}
+
+.location iframe{
+	display: block;
+	width: 100%;
+
+}
+
 /* *******************************************************************************
         							Hours of Operation
 ******************************************************************************** */
@@ -75,6 +91,8 @@ table {
 	text-align: left;
 	border-top: .5px #222 solid;
 	border-bottom: .5px #222 solid;
+	border-left: .5px #222;
+	border-right: .5px #222;
 }
 
 .grid td{
