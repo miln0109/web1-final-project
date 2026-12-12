@@ -57,7 +57,43 @@ table {
 ******************************************************************************** */
 
 
-/* Hello! Baby is at my sisters, kid is at my BFF's, husband is out doing a Dune marathon, its just me and loenly me working away now. Everything takes so gosh darn long. Is it because I'm already to old to be learning new tricks quickly? Is it because I'm sleep deprevied from having a baby? Has my sweater been inside out all morning and no one told me? Anyway. Picking up where I left off, I continue to crawl upwards. Its time to put my big girl pants on and just do it. Nike. Micheal Scott. */
+
+
+/* *******************************************************************************
+        							Contact Us
+******************************************************************************** */
+
+.contact-box{
+	display: flex;
+	flex-direction: column;
+	/* hey look at that theyre stacked on top of each other nicely already! is <br> good for anything now or is it going to get dusty up on that html shelf? */
+	width: 100%;
+
+}
+.contact-box input{
+
+}
+
+/* at this point because the whole padding and rem thing hasnt clicked im just leaving these sections blank. I'm going to ask either one of my peers, you or mabye copilot again. I need to have something repeated at least 10 times before it sinks in it feels like. */
+
+.contact-box textarea{
+
+}
+
+.send-button{
+	background-color: #222;
+	color:#c78c06;
+	border: none;
+}
+
+.send-button:hover{
+	background-color: #c78c06;
+	color: #222;
+}
+
+/* Hello! Baby is at my sisters, kid is at my BFF's, husband is out doing a Dune marathon, its just me and loenly me working away now. Everything takes so gosh darn long. Is it because I'm already too old to be learning new tricks quickly? Is it because I'm sleep deprevied from having a baby? Has my sweater been inside out all morning and no one told me? Anyway. Picking up where I left off, I continue to crawl upwards. Its time to put my big girl pants on and just do it. Nike. Micheal Scott. */
+
+
 
 /* *******************************************************************************
         							Location
@@ -65,7 +101,10 @@ table {
 .location{
 	display: flex;
 	flex-direction: column;
+	
 }
+
+/* gap, padding, margin....theyre all so confused in my mind. if one is a rococo dress and the other is a tighlaced corset what does that make gap? Honestly I just want the structure done. Ill come back and add the padding and rem and all that mess later. */
 
 .location iframe{
 	display: block;
@@ -89,6 +128,7 @@ table {
 .grid th{
 	background-color: #ffe6ac;
 	text-align: left;
+	border: .5px #222 solid;
 	border-top: .5px #222 solid;
 	border-bottom: .5px #222 solid;
 	border-left: .5px #222;
@@ -110,6 +150,8 @@ table {
         							Footer
 ******************************************************************************** */
 .footer {
+	display: flex;
+	flex-direction: column;
 	background-color: #222;
 	color: #c78c06;
 }
@@ -117,3 +159,10 @@ table {
 .footer a {
 	color:#c78c06;
 }
+
+/* I'm putting this promt note down here so that it doesnt clutter up my current work space: I asked copilot to help me understand em, rem, padding, margin and gap. Gap is just a flex/flexbox/grid thing from what i understand now and this is what it told me in regards to rem, em etc :Therefore:
+
+Use rem for predictable page spacing.
+Use em when spacing should scale with a component’s text size.
+Use px when exact fixed measurements are needed.
+You’ll usually get the most consistent layout using rem for margins, padding, and gaps. */
