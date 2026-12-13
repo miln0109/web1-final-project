@@ -66,9 +66,23 @@ table {
 /* I feel like a bit of a silly goose, can we just do that at the top of the page? je suis un imbicile. */
 
 .our-vision{
-	
+	display: flex;
+	flex-direction: column;
+	background-image: url(/web1-final-project/images/vision.jpg);
+	background-repeat: no-repeat;
 }
 
+.our-vision h2,p{
+	color: #fff;
+}
+
+.learn-more{
+	align-self: flex-start;
+	background: transparent;
+	color: #ffff;
+	border-color: #c78c06;
+}
+	
 
 
 /* *******************************************************************************
