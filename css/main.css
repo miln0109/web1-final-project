@@ -56,6 +56,43 @@ table {
         							Main Styles
 ******************************************************************************** */
 
+/* *******************************************************************************
+        							Our Vision
+******************************************************************************** */
+/* The lack of spacing between elements, and the css reset removing any fonts is really starting to annoy but i made this bed and i will lay in it. I went back looking through the git page lessons we did and i noticed:  .flexer{
+        display:flex;
+        /* gap can be used to put space between flexed elements */
+        /* gap: 1em;}  */			
+/* I feel like a bit of a silly goose, can we just do that at the top of the page? je suis un imbicile. */
+
+.our-vision{
+	
+}
+
+
+
+/* *******************************************************************************
+        							Our Team
+******************************************************************************** */
+/* oh my gosh oh my gosh im here! i only have like 6 big things left to do, probably a ton of mistakes i wont see and a bunch of things that im prorastinaitng going back and fixing...........i need to eat something. AND MEDIA QUERIES. But i just needd to add one or two of those right? I'll come back and edit this note when it is revealed  that it is not in fact that simple. */
+
+.our-team{
+	display: flex;
+	flex-direction: column;
+}
+
+.team-members{
+	background-color: #ffe6ac;
+	
+}
+
+.team-members hr{
+	color: #c78c06;
+}
+
+.team-members img{
+	width: 100%;
+}
 
 
 
