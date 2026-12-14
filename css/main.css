@@ -65,12 +65,16 @@ table {
 .hero {
 	display: flex;
 	flex-direction: column;
-	background-image: linear-gradient(rgba(0,0,0,0.5));
-	/* i appear to have added the gradient behind the image... */
+	background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0, 0, 0, 0.5)),
+				url(/images/main-banner.jpg);
+	/* i appear to have added the gradient behind the image... ummmmmm i guess it needs to be in its own box to be on top*/
+	
+	/* but when i add the css image like in the w3 example i get an overlay of the same image. so maybe ill take out the image from my css and just fetch it with the css path??? nope that doesnt work and then id loose the alt text....uhhhhh i may cry.*/
 
+	/* i went searching for articles that specifically use flex as opposed to fixed positions and things: https://nicolaslule.com/responsive-full-width-hero-image-using-flex/ i founf this and it looks like it  should work but it doesnt. do i wait and ask for help on wendesay or do i keep trying?  */
 } 
 
-.h1 {
+.hero h1 {
 	color: #fff;
 }
 
