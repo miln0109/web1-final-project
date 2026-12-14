@@ -57,6 +57,96 @@ table {
 ******************************************************************************** */
 
 /* *******************************************************************************
+        							Hero Banner
+******************************************************************************** */
+
+/* i think i need to edit my html, because right now i dont think that my my h1, image and button stuff are in anything, i thhink theyre just floating? imma be honest im pretty sure you told me that but i didnt really understand what you meant at the time but i think i do now lol so in this case i would use a section div, because it would be like a section in a newspaper. see i can learn things, just slowly. */
+
+.hero {
+	display: flex;
+	flex-direction: column;
+	background-image: linear-gradient(rgba(0,0,0,0.5));
+	/* i appear to have added the gradient behind the image... */
+
+} 
+
+.h1 {
+	color: #fff;
+}
+
+.hero p{
+	color: #fff;
+}
+
+.connect {
+	align-self: flex-start;
+	width: fit-content;
+	background-color: #c78c06;
+	color: #222;
+	border: none;
+}
+
+
+/* *******************************************************************************
+        							Our Services
+******************************************************************************** */
+
+.about-us {
+	background-color: #ffe6ac;
+	display: flex;
+	flex-direction: column;
+}
+
+
+/* What i had previously written was: flex-direction: wo-reverse. and i think that was because i had my webpaged streched more. it wasnt working now that my live port is 1/3 of my screen to emulate a mobile setup. so i guess ill save that for my moible query*/
+
+/* *******************************************************************************
+        							Our Services
+******************************************************************************** */
+
+/* eeeeekkkk we're here! One of my peers said that they titled all the classes for this section as "block" to make it easier when going back through their notes and past codepens. Depending, i may go back and change my html too to something similar. I know that I want to use nth-child to do this quickly, so i think i will hve to seperate the h2, because in the desktop version, the other boxes spread out to be stacked 2x3, so i dont want the heading to move in line with the other boxes...we shall see.*/
+
+/* im back monday morning with a tinge of panic. i can count the hours until this is due now. 52 hours  incase you were wondering. */
+
+.our-services {
+	display: flex;
+	flex-direction: column;
+}
+
+/* the services box container */
+
+.our-services .stack {
+	display: flex;
+	flex-direction: column;
+
+}
+
+.our-services article {
+	display: flex;
+	flex-direction: column;
+	background-color: #ffe6ac;
+	color: #222;
+}
+
+/* why isnt my p text bllllaaaaccckkkkk :'( */
+
+.our-services article p {
+	color: #222;
+}
+/* i ended up doing this because i couldnt figure why it was white and not black. maybe i wont need this by the time i get to the top and set the main rules for the h2's and font family etc. i found it. it was in the vision section. its fixed now. i leave it here for posterity */
+
+.black-button{
+	align-self: flex-start;
+	width: fit-content;
+	background-color: #222;
+	color: #fff;
+	border: none;
+}
+
+
+
+
+/* *******************************************************************************
         							Our Vision
 ******************************************************************************** */
 /* The lack of spacing between elements, and the css reset removing any fonts is really starting to annoy but i made this bed and i will lay in it. I went back looking through the git page lessons we did and i noticed:  .flexer{
@@ -70,19 +160,23 @@ table {
 	flex-direction: column;
 	background-image: url(/web1-final-project/images/vision.jpg);
 	background-repeat: no-repeat;
+	/* you know i dont think i need the no repeate with flex. */
 }
 
-.our-vision h2,p{
+.our-vision h2 {
 	color: #fff;
 }
 
+.our-vision p {
+	color: #fff;
+}
 .learn-more{
 	align-self: flex-start;
-	background: transparent;
+	background: transparent; 
 	color: #ffff;
 	border-color: #c78c06;
 }
-	
+	/* something be funky with this button. */
 
 
 /* *******************************************************************************
