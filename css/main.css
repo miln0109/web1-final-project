@@ -60,6 +60,8 @@ table {
 
 .wrapper{
 	background-color: #fff;
+	display: grid;
+	grid-template-columns: auto;
 }
 
 body {	
@@ -87,24 +89,31 @@ p {
 ******************************************************************************** */
 /* ive opted to leave it for now. im so close i can taste it, and i want to get it done tonight, so that i can tinker with it tomorrow and have it mostly solid for wendesday */
 
+
+
 .nav {
 	display: flex;
 	flex-direction: column;
-	background-color: #c78c06;
+	background-color: #222;
+	padding: 1rem;
 }
 
-.nav img{
+.nav img {
 	align-self: start;
-}
-
-nav a.active-yellow-button {
 	background-color: #c78c06;
-	color: #222;
+	padding: 1rem 1rem;
 }
+.logo {
+	background-color: #c78c06;
+	padding: 1rem;
+}
+/* i was having (still am having issues with the bleed. so i went back and added a class for the logo image to give it a background */
 
 nav {
 	display: flex;
 	flex-direction: column;
+	align-items: center;
+	width: 100%;
 	background-color: #222;
 }
 
@@ -112,15 +121,21 @@ nav {
 
 nav a {
 	color: #c78c06;
+	text-align: center;
 	text-decoration: none;
+	padding: 1rem;
 }
 
 nav form {
 	display: flex;
+	flex-direction: row;
+	align-items: center;
+
 }
 
 
 .magnifying-glass {
+	display: flex;
 	background-color: #222;
 	color:#c78c06;
 	border: 1px solid #c78c06;
@@ -131,7 +146,7 @@ nav form {
         							Hero Banner
 ******************************************************************************** */
 
-/* i think i need to edit my html, because right now i dont think that my my h1, image and button stuff are in anything, i thhink theyre just floating? imma be honest im pretty sure you told me that but i didnt really understand what you meant at the time but i think i do now lol so in this case i would use a section div, because it would be like a section in a newspaper. see i can learn things, just slowly. */
+/* i think i need to edit my html, because right now i dont think that my my h1, image and button stuff are in anything, i think theyre just floating? imma be honest im pretty sure you told me that but i didnt really understand what you meant at the time but i think i do now lol so in this case i would use a section div, because it would be like a section in a newspaper. see i can learn things, just slowly. */
 
 .hero {
 	display: flex;
@@ -339,7 +354,6 @@ nav form {
 .grid{
 	display: flex;
 	flex-direction: column;
-	flex-flow: wrap;
 }
 
 .grid table{
