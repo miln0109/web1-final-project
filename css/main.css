@@ -309,6 +309,10 @@ nav form {
 	padding: 1rem;
 	gap: 1rem;
 }
+.our-team h2 {
+	font-size: 2.25rem;
+	font-weight: 700;
+}
 
 .team-members {
 	display: flex;
@@ -364,8 +368,9 @@ nav form {
 /* *******************************************************************************
         							Contact Us
 ******************************************************************************** */
+/* 15/12 another day another dollar. you know i thought the padding was going to be the hhardest part, but so far its been pretty simple. the key is not to think about the numbers and just start at 1 and see if it looks right-ish. if it doesnt maybe throw in a gap or two, or change the rem value. at least thats what ive been doing */
 
-.contact-box{
+.contact-box {
 	display: flex;
 	flex-direction: column;
 	/* hey look at that theyre stacked on top of each other nicely already! is <br> good for anything now or is it going to get dusty up on that html shelf? */
@@ -373,23 +378,55 @@ nav form {
 	padding: 1rem;
 
 }
-.contact-box input{
+.contact-box input {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	padding: 1rem;
+	gap: 1rem;
 
 }
 
 /* at this point because the whole padding and rem thing hasnt clicked im just leaving these sections blank. I'm going to ask either one of my peers, you or mabye copilot again. I need to have something repeated at least 10 times before it sinks in it feels like. */
 
-.contact-box textarea{
-
+.contact-box textarea {
+	display: flex;
+	flex-direction: column;
+	padding: 1rem;
+	gap: 1rem;
 }
 
-.send-button{
+.contact-box form {
+	display: flex;
+	flex-direction: column;
+	/* padding: 1rem; */
+	gap: .5rem;
+}
+
+.contact-box h2 {
+	font-size: 2.25rem;
+	font-weight: 700;
+	padding-bottom: 1rem;
+}
+
+.contact-box h3 {
+	font-size: 1.5em;
+	font-weight: 500;
+	/* padding: 1rem; */
+	padding-bottom: 1rem;
+	gap: 1rem;
+	text-align: left;
+}
+
+.send-button {
+	align-self: flex-start;
 	background-color: #222;
 	color:#c78c06;
 	border: none;
+	gap: 1rem;
 }
 
-.send-button:hover{
+.send-button:hover {
 	background-color: #c78c06;
 	color: #222;
 }
@@ -401,15 +438,23 @@ nav form {
 /* *******************************************************************************
         							Location
 ******************************************************************************** */
-.location{
+.location {
 	display: flex;
 	flex-direction: column;
 	
 }
 
+.location h3 {
+	font-size: 1.5em;
+	font-weight: 700;
+	/* padding: 1rem; */
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+
+}
 /* gap, padding, margin....theyre all so confused in my mind. if one is a rococo dress and the other is a tighlaced corset what does that make gap? Honestly I just want the structure done. Ill come back and add the padding and rem and all that mess later. */
 
-.location iframe{
+.location iframe {
 	display: block;
 	width: 100%;
 
@@ -418,16 +463,25 @@ nav form {
 /* *******************************************************************************
         							Hours of Operation
 ******************************************************************************** */
-.grid{
+
+.grid {
 	display: flex;
 	flex-direction: column;
 }
 
-.grid table{
+.grid h3 {
+	font-size: 1.5em;
+	font-weight: 700;
+	/* padding: 1rem; */
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+}
+
+.grid table {
 	width: 100%;
 }
 
-.grid th{
+.grid th {
 	background-color: #ffe6ac;
 	text-align: left;
 	border: .5px #222 solid;
@@ -437,25 +491,28 @@ nav form {
 	border-right: .5px #222;
 }
 
-.grid td{
+.grid td {
 	text-align: left;
 	border: .5px #222 solid;
 }
 
-.grid tr{
+.grid tr {
 	text-align: left;
 	border: .5px #222 solid;
 }
-											/* the line in the middle is not working */
+											/* the line in the middle is not working. as of 12/15 its still not working. i wont let it hold me back though! screw you middle line */
 
 /* *******************************************************************************
         							Footer
 ******************************************************************************** */
+/* 15/12. okay so i worked my way up from this point, and ive come all the way back down with the padding. things are looking decent. still need to fix the gosh darn viison and hero bits, i want to get rid of that triangle thing in the message box, and if i have time space out the triangles in the buttons. but those last two are more cosmetic than anything. so back up i go to vision and hero. Ana said that she did her hero as a flexboc grid, so maybe ill try that and abandon the w3 schools template. */
+
 .footer {
 	display: flex;
 	flex-direction: column;
 	background-color: #222;
 	color: #c78c06;
+	padding: 1rem;
 }
 /* maybe there needs more gap between the <p> */
 .footer a {
