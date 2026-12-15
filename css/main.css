@@ -57,6 +57,43 @@ table {
 ******************************************************************************** */
 
 /* *******************************************************************************
+        							Navigation
+******************************************************************************** */
+/* ive opted to leave it for now. im so close i can taste it, and i want to get it done tonight, so that i can tinker with it tomorrow and have it mostly solid for wendesday */
+
+.nav {
+	display: flex;
+	flex-direction: column;
+	background-color: #c78c06;
+}
+
+.nav img{
+	align-self: start;
+}
+
+nav {
+	display: flex;
+	flex-direction: column;
+	background-color: #222;
+}
+
+nav a {
+	color: #c78c06;
+	text-decoration: none;
+}
+
+nav form {
+	display: flex;
+}
+
+.magnifying-glass {
+	background-color: #222;
+	color:#c78c06;
+	border: 1px solid #c78c06;
+}
+/* and with that ive got the baisics down. how badly would i do if i just submitted this? */
+
+/* *******************************************************************************
         							Hero Banner
 ******************************************************************************** */
 
@@ -71,7 +108,8 @@ table {
 	
 	/* but when i add the css image like in the w3 example i get an overlay of the same image. so maybe ill take out the image from my css and just fetch it with the css path??? nope that doesnt work and then id loose the alt text....uhhhhh i may cry.*/
 
-	/* i went searching for articles that specifically use flex as opposed to fixed positions and things: https://nicolaslule.com/responsive-full-width-hero-image-using-flex/ i founf this and it looks like it  should work but it doesnt. do i wait and ask for help on wendesay or do i keep trying?  */
+	/* i went searching for articles that specifically use flex as opposed to fixed positions and things: https://nicolaslule.com/responsive-full-width-hero-image-using-flex/ i founf this and it looks like it  should work but it doesnt. do i wait and ask for help on wendesay or do i keep trying? but it also means that i loose the alt text.....gah!  */
+	
 } 
 
 .hero h1 {
