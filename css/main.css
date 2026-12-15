@@ -52,163 +52,228 @@ table {
 
 /* So my css, was just so messy already, and it had been so long since I'd worked on anything that I wanted just a fresh blank slate. I will be c/p'ting from what i cut as it arrises. My previous versions are in git.  */
 
+/* SO i prompted on 12/15 at 11:30: do not change any code, fix alignment for readability, so now what follows is that. */
+
+/* I'm going to start by resetting the css. here i gooooo */
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+
+body {
+    line-height: 1;
+}
+
+ol, ul {
+    list-style: none;
+}
+
+blockquote, q {
+    quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* ahh a nice blank reset. */
+
+/* So my css, was just so messy already, and it had been so long since I'd worked on anything that I wanted just a fresh blank slate. I will be c/p'ting from what i cut as it arrises. My previous versions are in git. */
+
+
 /* *******************************************************************************
-        							Main Styles
+                                    Main Styles
 ******************************************************************************** */
 
 /* time for the padding nightmare to begin. */
 
-.wrapper{
-	background-color: #fff;
-	display: grid;
-	grid-template-columns: auto;
+.wrapper {
+    background-color: #fff;
+    display: grid;
+    grid-template-columns: auto;
 }
 
-body {	
-	font-family: "Open Sans",sans-serif;
-	font-size: 16px;
+body {
+    font-family: "Open Sans",sans-serif;
+    font-size: 16px;
 }
 
 h1 {
-  font-size: 10rem;  
-  font-weight: 700;
-  /* 2.5 * 16 = 40px  */
+    font-size: 10rem;
+    font-weight: 700;
+    /* 2.5 * 16 = 40px  */
 }
 
 h2 {
-  font-size: 1.875rem; 
-  font-weight: 700;
-  /*  1.875 * 16 = 30px  */
+    font-size: 1.875rem;
+    font-weight: 700;
+    /*  1.875 * 16 = 30px  */
 }
 
 h3 {
-	font-size: 1.5rem;
-	font-weight: 700;
+    font-size: 1.5rem;
+    font-weight: 700;
 }
 
 h2 {
-	font-size: 1.25rem;
-	font-weight: 600;
+    font-size: 1.25rem;
+    font-weight: 600;
 }
 
 /* i pulled the hh3/4 out of my head becuase the thing i copied didnt include those so i chose the numbers to be between the 1.875 of the hh2 and the 1 of the p */
 
-p { 
-  font-size: 1rem; 
-  /*  1.875 * 16 = 30px  */
+p {
+    font-size: 1rem;
+    /*  1.875 * 16 = 30px  */
 }
 
 
 /* *******************************************************************************
-        							Navigation
+                                    Navigation
 ******************************************************************************** */
+
 /* ive opted to leave it for now. im so close i can taste it, and i want to get it done tonight, so that i can tinker with it tomorrow and have it mostly solid for wendesday */
 
-
-
 .nav {
-	display: flex;
-	flex-direction: column;
-	background-color: #222;
-	padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    background-color: #222;
+    padding: 1rem;
 }
 
 .nav img {
-	align-self: start;
-	background-color: #c78c06;
-	padding: 1rem 1rem;
+    align-self: start;
+    background-color: #c78c06;
+    padding: 1rem 1rem;
 }
+
 .logo {
-	background-color: #c78c06;
-	padding: 1rem;
+    background-color: #c78c06;
+    padding: 1rem;
 }
+
 /* i was having (still am) having issues with the bleed. so i went back and added a class for the logo image to give it a background */
 
 nav {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	width: 100%;
-	background-color: #222;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: #222;
 }
 
-
-
 nav a {
-	color: #c78c06;
-	text-align: center;
-	text-decoration: none;
-	padding: 1rem;
+    color: #c78c06;
+    text-align: center;
+    text-decoration: none;
+    padding: 1rem;
 }
 
 nav form {
-	display: flex;
-	flex-direction: row;
-	align-items: center;
-
+    display: flex;
+    flex-direction: row;
+    align-items: center;
 }
-
 
 .magnifying-glass {
-	display: flex;
-	background-color: #222;
-	color:#c78c06;
-	border: 1px solid #c78c06;
+    display: flex;
+    background-color: #222;
+    color:#c78c06;
+    border: 1px solid #c78c06;
 }
+
 /* and with that ive got the baisics down. how badly would i do if i just submitted this? */
 
+
 /* *******************************************************************************
-        							Hero Banner
+                                    Hero Banner
 ******************************************************************************** */
 
 /* i think i need to edit my html, because right now i dont think that my my h1, image and button stuff are in anything, i think theyre just floating? imma be honest im pretty sure you told me that but i didnt really understand what you meant at the time but i think i do now lol so in this case i would use a section div, because it would be like a section in a newspaper. see i can learn things, just slowly. */
 
 .hero {
-	display: flex;
-	flex-direction: column;
-	background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0, 0, 0, 0.5)),
-				url(/images/main-banner.jpg);
-	/* i appear to have added the gradient behind the image... ummmmmm i guess it needs to be in its own box to be on top*/
-	
-	/* but when i add the css image like in the w3 example i get an overlay of the same image. so maybe ill take out the image from my css and just fetch it with the css path??? nope that doesnt work and then id loose the alt text....uhhhhh i may cry.*/
+    display: flex;
+    flex-direction: column;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0, 0, 0, 0.5)),
+                url(/images/main-banner.jpg);
 
-	/* i went searching for articles that specifically use flex as opposed to fixed positions and things: https://nicolaslule.com/responsive-full-width-hero-image-using-flex/ i founf this and it looks like it  should work but it doesnt. do i wait and ask for help on wendesay or do i keep trying? but it also means that i loose the alt text.....gah!  */
-	
-} 
+    /* i appear to have added the gradient behind the image... ummmmmm i guess it needs to be in its own box to be on top*/
+
+    /* but when i add the css image like in the w3 example i get an overlay of the same image. so maybe ill take out the image from my css and just fetch it with the css path??? nope that doesnt work and then id loose the alt text....uhhhhh i may cry.*/
+
+    /* i went searching for articles that specifically use flex as opposed to fixed positions and things: https://nicolaslule.com/responsive-full-width-hero-image-using-flex/ i founf this and it looks like it  should work but it doesnt. do i wait and ask for help on wendesay or do i keep trying? but it also means that i loose the alt text.....gah!  */
+
+}
 
 .hero h1 {
-	color: #fff;
+    color: #fff;
 }
 
 .hero p{
-	color: #fff;
+    color: #fff;
 }
 
 .connect {
-	align-self: flex-start;
-	width: fit-content;
-	background-color: #c78c06;
-	color: #222;
-	border: none;
+    align-self: flex-start;
+    width: fit-content;
+    background-color: #c78c06;
+    color: #222;
+    border: none;
 }
 
 
 /* *******************************************************************************
-        							About Us
+                                    About Us
 ******************************************************************************** */
 
 .about-us {
-	background-color: #ffe6ac;
-	display: flex;
-	flex-direction: column;
-	gap: 1rem;
-	padding: 1rem;
+    background-color: #ffe6ac;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
 }
 
 /* What i had previously written was: flex-direction: wo-reverse. and i think that was because i had my webpaged streched more. it wasnt working now that my live port is 1/3 of my screen to emulate a mobile setup. so i guess ill save that for my moible query*/
 
+
 /* *******************************************************************************
-        							Our Services
+                                    Our Services
 ******************************************************************************** */
 
 /* eeeeekkkk we're here! One of my peers said that they titled all the classes for this section as "block" to make it easier when going back through their notes and past codepens. Depending, i may go back and change my html too to something similar. I know that I want to use nth-child to do this quickly, so i think i will hve to seperate the h2, because in the desktop version, the other boxes spread out to be stacked 2x3, so i dont want the heading to move in line with the other boxes...we shall see.*/
@@ -216,308 +281,334 @@ nav form {
 /* im back monday morning with a tinge of panic. i can count the hours until this is due now. 52 hours  incase you were wondering. */
 
 .our-services {
-	display: flex;
-	flex-direction: column;
-	padding: 1rem;
-	gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
 }
 
 /* the services box container */
 
 .our-services .stack {
-	display: flex;
-	flex-direction: column;
-	gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
 
 .our-services article {
-	display: flex;
-	flex-direction: column;
-	padding: 1rem;
-	gap: 1rem;
-	background-color: #ffe6ac;
-	color: #222;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+    background-color: #ffe6ac;
+    color: #222;
 }
 
 /* why isnt my p text bllllaaaaccckkkkk :'( */
 
 .our-services article p {
-	color: #222;
+    color: #222;
 }
+
 /* i ended up doing this because i couldnt figure why it was white and not black. maybe i wont need this by the time i get to the top and set the main rules for the h2's and font family etc. i found it. it was in the vision section. its fixed now. i leave it here for posterity */
 
 .black-button {
-	align-self: flex-start;
-	width: fit-content;
-	background-color: #222;
-	color: #fff;
-	border: none;
-	padding: 1rem 2rem;
+    align-self: flex-start;
+    width: fit-content;
+    background-color: #222;
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
 }
+
 /* do i care that the triangle is right next to the last word of the buttons, yes. yes i do. it bothers me immensely. am i going to stop to fix it now? no. this i deem to be a luxury tinker so i move on.   */
 
 
 /* *******************************************************************************
-        							Our Vision
+                                    Our Vision
 ******************************************************************************** */
+
 /* The lack of spacing between elements, and the css reset removing any fonts is really starting to annoy but i made this bed and i will lay in it. I went back looking through the git page lessons we did and i noticed:  .flexer{
         display:flex;
         /* gap can be used to put space between flexed elements */
-        /* gap: 1em;}  */			
+        /* gap: 1em;}  */
+
 /* I feel like a bit of a silly goose, can we just do that at the top of the page? je suis une imbécile */
 
 .our-vision {
-	display: flex;
-	flex-direction: column;
-	background-image: url(/web1-final-project/images/vision.jpg);
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
-	padding: 5rem 1rem;
-	/* you know i dont think i need the no repeate with flex.  */
-	/* it turns out yes. */
-	/* my image is to wide. */
+    display: flex;
+    flex-direction: column;
+    background-image: url(/web1-final-project/images/vision.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5rem 1rem;
+
+    /* you know i dont think i need the no repeate with flex.  */
+    /* it turns out yes. */
+    /* my image is to wide. */
 }
 
 .our-vision h2 {
-	font-size: 5rem;
-	color: #fff;
+    font-size: 5rem;
+    color: #fff;
 }
 
 .our-vision p {
-	color: #fff;
-	padding: 1rem;
+    color: #fff;
+    padding: 1rem;
 }
-.learn-more {
-	align-self: flex-start;
-	background: transparent; 
-	color: #ffff;
-	border-color: #c78c06;
-	padding: 1rem 1rem;
-}
-	/* something be funky with this button. */
 
+.learn-more {
+    align-self: flex-start;
+    background: transparent;
+    color: #ffff;
+    border-color: #c78c06;
+    padding: 1rem 1rem;
+}
+
+/* something be funky with this button. */
 
 /* *******************************************************************************
-        							Our Team
+                                    Our Team
 ******************************************************************************** */
-/* oh my gosh oh my gosh im here! i only have like 6 big things left to do, probably a ton of mistakes i wont see and a bunch of things that im prorastinaitng going back and fixing...........i need to eat something. AND MEDIA QUERIES. But i just needd to add one or two of those right? I'll come back and edit this note when it is revealed  that it is not in fact that simple. */
+
+/* oh my gosh oh my gosh im here! i only have like 6 big things left to do, probably a ton of mistakes i wont see and a bunch of things that im prorastinaiting going back and fixing...........i need to eat something. AND MEDIA QUERIES. But i just needd to add one or two of those right? I'll come back and edit this note when it is revealed  that it is not in fact that simple. */
 
 .our-team {
-	display: flex;
-	flex-direction: column;
-	padding: 1rem;
-	gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
 }
+
 .our-team h2 {
-	font-size: 2.25rem;
-	font-weight: 700;
+    font-size: 2.25rem;
+    font-weight: 700;
 }
 
 .team-members {
-	display: flex;
-	flex-direction: column;
-	padding: 1rem;
-	gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
 }
 
 .team-members h4 {
-	font-weight: 700;
-	padding-bottom: 1rem;
-	
+    font-weight: 700;
+    padding-bottom: 1rem;
 }
 
 .team-members hr {
-	border: 2px solid #c78c06;
-	width: 100%;
+    border: 2px solid #c78c06;
+    width: 100%;
 }
+
 /* i think i might need to change my html to make these more like the services. theres no white inbetween the two boxes */
 
 /* i added seperate team pages. */
-.team-john {
-	display: flex;
-	flex-direction: column;
-	background-color: #ffe6ac;
-	padding: 0 ;	
-}
-/* i think im going to seperate the text from the images, i cant seem to get the image to stretch across without making the text funky or loosing the white gap between them */
-.team-bob {
-	display: flex;
-	flex-direction: column;
-	background-color: #ffe6ac;
-	padding: 0;
 
+.team-john {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffe6ac;
+    padding: 0;
+}
+
+/* i think im going to seperate the text from the images, i cant seem to get the image to stretch across without making the text funky or loosing the white gap between them */
+
+.team-bob {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffe6ac;
+    padding: 0;
 }
 
 .team-info {
-	display: flex;
-	flex-direction: column;
-	padding: 0.5rem;
-	gap: 0.5rem;
-
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    gap: 0.5rem;
 }
 
 .team-members img {
-	width: 100%;
-	display: block;
-	/* why did i write this days ago? gosh these notes are going to be so confusing lol. do i need to have it be width 100? do all my other imates need it> is this the solution to my weird vision section?*/
-}
+    width: 100%;
+    display: block;
 
+    /* why did i write this days ago? gosh these notes are going to be so confusing lol. do i need to have it be width 100? do all my other imates need it> is this the solution to my weird vision section?*/
+}
 
 
 /* *******************************************************************************
-        							Contact Us
+                                    Contact Us
 ******************************************************************************** */
+
 /* 15/12 another day another dollar. you know i thought the padding was going to be the hhardest part, but so far its been pretty simple. the key is not to think about the numbers and just start at 1 and see if it looks right-ish. if it doesnt maybe throw in a gap or two, or change the rem value. at least thats what ive been doing */
 
 .contact-box {
-	display: flex;
-	flex-direction: column;
-	/* hey look at that theyre stacked on top of each other nicely already! is <br> good for anything now or is it going to get dusty up on that html shelf? */
-	width: 100%;
-	padding: 1rem;
+    display: flex;
+    flex-direction: column;
 
+    /* hey look at that theyre stacked on top of each other nicely already! is <br> good for anything now or is it going to get dusty up on that html shelf? */
+
+    width: 100%;
+    padding: 1rem;
 }
-.contact-box input {
-	display: flex;
-	flex-direction: column;
-	width: 100%;
-	padding: 1rem;
-	gap: 1rem;
 
+.contact-box input {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem;
+    gap: 1rem;
 }
 
 /* at this point because the whole padding and rem thing hasnt clicked im just leaving these sections blank. I'm going to ask either one of my peers, you or mabye copilot again. I need to have something repeated at least 10 times before it sinks in it feels like. */
 
 .contact-box textarea {
-	display: flex;
-	flex-direction: column;
-	padding: 1rem;
-	gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
 }
 
 .contact-box form {
-	display: flex;
-	flex-direction: column;
-	/* padding: 1rem; */
-	gap: .5rem;
+    display: flex;
+    flex-direction: column;
+
+    /* padding: 1rem; */
+
+    gap: .5rem;
 }
 
 .contact-box h2 {
-	font-size: 2.25rem;
-	font-weight: 700;
-	padding-bottom: 1rem;
+    font-size: 2.25rem;
+    font-weight: 700;
+    padding-bottom: 1rem;
 }
 
 .contact-box h3 {
-	font-size: 1.5em;
-	font-weight: 500;
-	/* padding: 1rem; */
-	padding-bottom: 1rem;
-	gap: 1rem;
-	text-align: left;
+    font-size: 1.5em;
+    font-weight: 500;
+
+    /* padding: 1rem; */
+
+    padding-bottom: 1rem;
+    gap: 1rem;
+    text-align: left;
 }
 
 .send-button {
-	align-self: flex-start;
-	background-color: #222;
-	color:#c78c06;
-	border: none;
-	gap: 1rem;
+    align-self: flex-start;
+    background-color: #222;
+    color:#c78c06;
+    border: none;
+    gap: 1rem;
 }
 
 .send-button:hover {
-	background-color: #c78c06;
-	color: #222;
+    background-color: #c78c06;
+    color: #222;
 }
 
 /* Hello! Baby is at my sisters, kid is at my BFF's, husband is out doing a Dune marathon, its just me and loenly me working away now. Everything takes so gosh darn long. Is it because I'm already too old to be learning new tricks quickly? Is it because I'm sleep deprevied from having a baby? Has my sweater been inside out all morning and no one told me? Anyway. Picking up where I left off, I continue to crawl upwards. Its time to put my big girl pants on and just do it. Nike. Micheal Scott. */
 
 
-
 /* *******************************************************************************
-        							Location
+                                    Location
 ******************************************************************************** */
+
 .location {
-	display: flex;
-	flex-direction: column;
-	
+    display: flex;
+    flex-direction: column;
 }
 
 .location h3 {
-	font-size: 1.5em;
-	font-weight: 700;
-	/* padding: 1rem; */
-	padding-top: 1rem;
-	padding-bottom: 1rem;
+    font-size: 1.5em;
+    font-weight: 700;
 
+    /* padding: 1rem; */
+
+    padding-top: 1rem;
+    padding-bottom: 1rem;
 }
+
 /* gap, padding, margin....theyre all so confused in my mind. if one is a rococo dress and the other is a tighlaced corset what does that make gap? Honestly I just want the structure done. Ill come back and add the padding and rem and all that mess later. */
 
 .location iframe {
-	display: block;
-	width: 100%;
-
+    display: block;
+    width: 100%;
 }
 
+
 /* *******************************************************************************
-        							Hours of Operation
+                                    Hours of Operation
 ******************************************************************************** */
 
 .grid {
-	display: flex;
-	flex-direction: column;
+    display: flex;
+    flex-direction: column;
 }
 
 .grid h3 {
-	font-size: 1.5em;
-	font-weight: 700;
-	/* padding: 1rem; */
-	padding-top: 1rem;
-	padding-bottom: 1rem;
+    font-size: 1.5em;
+    font-weight: 700;
+
+    /* padding: 1rem; */
+
+    padding-top: 1rem;
+    padding-bottom: 1rem;
 }
 
 .grid table {
-	width: 100%;
+    width: 100%;
 }
 
 .grid th {
-	background-color: #ffe6ac;
-	text-align: left;
-	border: .5px #222 solid;
-	border-top: .5px #222 solid;
-	border-bottom: .5px #222 solid;
-	border-left: .5px #222;
-	border-right: .5px #222;
+    background-color: #ffe6ac;
+    text-align: left;
+    border: .5px #222 solid;
+    border-top: .5px #222 solid;
+    border-bottom: .5px #222 solid;
+    border-left: .5px #222 solid;
+    border-right: .5px #222 solid;
 }
 
 .grid td {
-	text-align: left;
-	border: .5px #222 solid;
+    text-align: left;
+    border: .5px #222 solid;
 }
 
 .grid tr {
-	text-align: left;
-	border: .5px #222 solid;
+    text-align: left;
+    border: .5px #222 solid;
 }
-											/* the line in the middle is not working. as of 12/15 its still not working. i wont let it hold me back though! screw you middle line */
+
+/* the line in the middle is not working. as of 12/15 its still not working. i wont let it hold me back though! screw you middle line. update later...well it did annyo me and i noticed i had left off two lines without putting solid, so i added it, and now thhere is a line but its ridiculously far to the left so you know what thats good enough. */
+
 
 /* *******************************************************************************
-        							Footer
+                                    Footer
 ******************************************************************************** */
+
 /* 15/12. okay so i worked my way up from this point, and ive come all the way back down with the padding. things are looking decent. still need to fix the gosh darn viison and hero bits, i want to get rid of that triangle thing in the message box, and if i have time space out the triangles in the buttons. but those last two are more cosmetic than anything. so back up i go to vision and hero. Ana said that she did her hero as a flexboc grid, so maybe ill try that and abandon the w3 schools template. */
 
 .footer {
-	display: flex;
-	flex-direction: column;
-	background-color: #222;
-	color: #c78c06;
-	padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    background-color: #222;
+    color: #c78c06;
+    padding: 1rem;
+    gap: 1rem;
 }
+
 /* maybe there needs more gap between the <p> */
+
 .footer a {
-	color:#c78c06;
+    color:#c78c06;
 }
+
+/* 12/15 congratulations to me there are no erros and my css is valid! now i face aan ethical dileemma. do i use the ai to help me fix the spots that have been invadiny my literal dreams? yes for the past four nights i have had dreams about trying to code this gosh darn website. bonus, the classical definition of of dilemma is a choice between two unsatisfactory options which is so real. it is unsatisfactory to me to have these errors persist, but also for me to cave into the allure that is using ai to solve my propblems. the biggest thing in favour of using copilot or whatever the thing is, is that i have 27 hours until this is due and i still need to do the media query*/
 
 /* I'm putting this promt note down here so that it doesnt clutter up my current work space: I asked copilot to help me understand em, rem, padding, margin and gap. Gap is just a flex/flexbox/grid thing from what i understand now and this is what it told me in regards to rem, em etc :Therefore:
 
