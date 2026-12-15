@@ -246,7 +246,7 @@ nav form {
 }
 /* i ended up doing this because i couldnt figure why it was white and not black. maybe i wont need this by the time i get to the top and set the main rules for the h2's and font family etc. i found it. it was in the vision section. its fixed now. i leave it here for posterity */
 
-.black-button{
+.black-button {
 	align-self: flex-start;
 	width: fit-content;
 	background-color: #222;
@@ -266,7 +266,7 @@ nav form {
         /* gap: 1em;}  */			
 /* I feel like a bit of a silly goose, can we just do that at the top of the page? je suis une imbécile */
 
-.our-vision{
+.our-vision {
 	display: flex;
 	flex-direction: column;
 	background-image: url(/web1-final-project/images/vision.jpg);
@@ -288,7 +288,7 @@ nav form {
 	color: #fff;
 	padding: 1rem;
 }
-.learn-more{
+.learn-more {
 	align-self: flex-start;
 	background: transparent; 
 	color: #ffff;
@@ -303,22 +303,60 @@ nav form {
 ******************************************************************************** */
 /* oh my gosh oh my gosh im here! i only have like 6 big things left to do, probably a ton of mistakes i wont see and a bunch of things that im prorastinaitng going back and fixing...........i need to eat something. AND MEDIA QUERIES. But i just needd to add one or two of those right? I'll come back and edit this note when it is revealed  that it is not in fact that simple. */
 
-.our-team{
+.our-team {
 	display: flex;
 	flex-direction: column;
+	padding: 1rem;
+	gap: 1rem;
 }
 
-.team-members{
-	background-color: #ffe6ac;
+.team-members {
+	display: flex;
+	flex-direction: column;
+	padding: 1rem;
+	gap: 1rem;
+}
+
+.team-members h4 {
+	font-weight: 700;
+	padding-bottom: 1rem;
 	
 }
 
-.team-members hr{
-	color: #c78c06;
+.team-members hr {
+	border: 2px solid #c78c06;
+	width: 100%;
+}
+/* i think i might need to change my html to make these more like the services. theres no white inbetween the two boxes */
+
+/* i added seperate team pages. */
+.team-john {
+	display: flex;
+	flex-direction: column;
+	background-color: #ffe6ac;
+	padding: 0 ;	
+}
+/* i think im going to seperate the text from the images, i cant seem to get the image to stretch across without making the text funky or loosing the white gap between them */
+.team-bob {
+	display: flex;
+	flex-direction: column;
+	background-color: #ffe6ac;
+	padding: 0;
+
 }
 
-.team-members img{
+.team-info {
+	display: flex;
+	flex-direction: column;
+	padding: 0.5rem;
+	gap: 0.5rem;
+
+}
+
+.team-members img {
 	width: 100%;
+	display: block;
+	/* why did i write this days ago? gosh these notes are going to be so confusing lol. do i need to have it be width 100? do all my other imates need it> is this the solution to my weird vision section?*/
 }
 
 
@@ -332,6 +370,7 @@ nav form {
 	flex-direction: column;
 	/* hey look at that theyre stacked on top of each other nicely already! is <br> good for anything now or is it going to get dusty up on that html shelf? */
 	width: 100%;
+	padding: 1rem;
 
 }
 .contact-box input{
