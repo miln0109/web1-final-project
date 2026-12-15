@@ -56,6 +56,32 @@ table {
         							Main Styles
 ******************************************************************************** */
 
+/* time for the padding nightmare to begin. */
+
+.wrapper{
+	background-color: #fff;
+}
+
+body {	
+	font-family: "Open Sans",sans-serif;
+	font-size: 16px;
+}
+
+h1 {
+  font-size: 2.5rem;  
+  /* 2.5 * 16 = 40px  */
+}
+
+h2 {
+  font-size: 1.875rem; 
+  /*  1.875 * 16 = 30px  */
+}
+p { 
+  font-size: 1rem; 
+  /*  1.875 * 16 = 30px  */
+}
+
+
 /* *******************************************************************************
         							Navigation
 ******************************************************************************** */
@@ -71,11 +97,18 @@ table {
 	align-self: start;
 }
 
+nav a.active-yellow-button {
+	background-color: #c78c06;
+	color: #222;
+}
+
 nav {
 	display: flex;
 	flex-direction: column;
 	background-color: #222;
 }
+
+
 
 nav a {
 	color: #c78c06;
@@ -85,6 +118,7 @@ nav a {
 nav form {
 	display: flex;
 }
+
 
 .magnifying-glass {
 	background-color: #222;
@@ -353,3 +387,5 @@ Use rem for predictable page spacing.
 Use em when spacing should scale with a component’s text size.
 Use px when exact fixed measurements are needed.
 You’ll usually get the most consistent layout using rem for margins, padding, and gaps. */
+
+/* now that im back up to the main styles, im going to paste what i had originally deleted down here for *history* */
