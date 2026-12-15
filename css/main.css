@@ -80,6 +80,19 @@ h2 {
   font-weight: 700;
   /*  1.875 * 16 = 30px  */
 }
+
+h3 {
+	font-size: 1.5rem;
+	font-weight: 700;
+}
+
+h2 {
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+
+/* i pulled the hh3/4 out of my head becuase the thing i copied didnt include those so i chose the numbers to be between the 1.875 of the hh2 and the 1 of the p */
+
 p { 
   font-size: 1rem; 
   /*  1.875 * 16 = 30px  */
@@ -205,6 +218,8 @@ nav form {
 .our-services {
 	display: flex;
 	flex-direction: column;
+	padding: 1rem;
+	gap: 1rem;
 }
 
 /* the services box container */
@@ -212,12 +227,14 @@ nav form {
 .our-services .stack {
 	display: flex;
 	flex-direction: column;
-
+	gap: 1rem;
 }
 
 .our-services article {
 	display: flex;
 	flex-direction: column;
+	padding: 1rem;
+	gap: 1rem;
 	background-color: #ffe6ac;
 	color: #222;
 }
@@ -235,9 +252,9 @@ nav form {
 	background-color: #222;
 	color: #fff;
 	border: none;
+	padding: 1rem 2rem;
 }
-
-
+/* do i care that the triangle is right next to the last word of the buttons, yes. yes i do. it bothers me immensely. am i going to stop to fix it now? no. this i deem to be a luxury tinker so i move on.   */
 
 
 /* *******************************************************************************
@@ -247,28 +264,36 @@ nav form {
         display:flex;
         /* gap can be used to put space between flexed elements */
         /* gap: 1em;}  */			
-/* I feel like a bit of a silly goose, can we just do that at the top of the page? je suis un imbicile. */
+/* I feel like a bit of a silly goose, can we just do that at the top of the page? je suis une imbécile */
 
 .our-vision{
 	display: flex;
 	flex-direction: column;
 	background-image: url(/web1-final-project/images/vision.jpg);
+	background-size: cover;
+	background-position: center;
 	background-repeat: no-repeat;
-	/* you know i dont think i need the no repeate with flex. */
+	padding: 5rem 1rem;
+	/* you know i dont think i need the no repeate with flex.  */
+	/* it turns out yes. */
+	/* my image is to wide. */
 }
 
 .our-vision h2 {
+	font-size: 5rem;
 	color: #fff;
 }
 
 .our-vision p {
 	color: #fff;
+	padding: 1rem;
 }
 .learn-more{
 	align-self: flex-start;
 	background: transparent; 
 	color: #ffff;
 	border-color: #c78c06;
+	padding: 1rem 1rem;
 }
 	/* something be funky with this button. */
 
