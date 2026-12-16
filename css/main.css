@@ -455,32 +455,39 @@ nav form {
 .team-john {
     display: flex;
     flex-direction: column;
-    background-color: #ffe6ac;
-    padding: 0;
+    padding: 1;
 }
-
-/* i think im going to seperate the text from the images, i cant seem to get the image to stretch across without making the text funky or loosing the white gap between them */
 
 .team-bob {
+	display: flex;
+	flex-direction: column;
+	padding: 1;
+}
+/* i think im going to seperate the text from the images, i cant seem to get the image to stretch across without making the text funky or loosing the white gap between them */
+
+.john-info {
     display: flex;
     flex-direction: column;
     background-color: #ffe6ac;
-    padding: 0;
+    padding: 1rem;
+	gap: 0.5rem;
 }
 
-.team-info {
+.bob-info {
     display: flex;
     flex-direction: column;
-    padding: 0.5rem;
+    background-color: #ffe6ac;
+    padding: 1rem;
     gap: 0.5rem;
 }
 
 .team-members img {
     width: 100%;
     display: block;
+}
 
     /* why did i write this days ago? gosh these notes are going to be so confusing lol. do i need to have it be width 100? do all my other imates need it> is this the solution to my weird vision section?*/
-}
+
 
 
 /* *******************************************************************************
@@ -662,6 +669,8 @@ nav form {
 
 /* so for the media queries, i need to change the nav, layout the serivces in a 2 on top 3 on bottom, mix/match the images and bios of the teman and then bring the message/location to be beside each other leaving the hours to stretch across the bottom */
 
+/* top of the page stuff */
+
 @media screen and (min-width: 760px) {
 	nav {
 		display: flex;
@@ -673,6 +682,8 @@ nav form {
 		/* i need to bring the logo down to sit inline with the rest of the nav */
 	}
 }
+
+/* our serivces media queries */
 
 @media screen and (min-width: 760px) {
 	.our-services .stack {
@@ -704,6 +715,35 @@ nav form {
 		grid-column: span 2;
 	}
 }
+
+/* about us media queries */
+
+/* pleasee for the love of god let it be as simple as row reverse. */
+/* narrator: it was not in fact as simple as roww-reverse. */
+/* i dont remember why i thought row reverse was going to work, but i  had it in my notes to do that. but i think im just going to make it a grid cause why not. */
+/* can you tell me if row reverse would've worked? was that something i literally dreamt? */
+
+@media screen and (min-width: 760px) {
+
+	.team-members {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.team-john {
+		grid-column: 2;
+		grid-row: 1;
+
+	}
+
+	.team-bob{
+		grid-column: 1;
+		grid-row: 2;
+	}
+}
+/* /* uhhhh i dont remember how to do a grid that isnt nth child. feels silly to do that for something that in theory should be 4 boxes total. ive edited my html to put everything in its own div. */
+	
+
 
 /* 12/15 congratulations to me there are no erros and my css is valid! now i face aan ethical dileemma. do i use the ai to help me fix the spots that have been invading my literal dreams? yes for the past four nights i have had dreams about trying to code this gosh darn website. bonus, the classical definition of of dilemma is a choice between two unsatisfactory options which is so real. it is unsatisfactory to me to have these errors persist, but also for me to cave into the allure that is using ai to solve my propblems. the biggest thing in favour of using copilot or whatever the thing is, is that i have 27 hours until this is due and i still need to do the media query*/
 
