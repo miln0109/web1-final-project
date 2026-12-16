@@ -44,7 +44,7 @@
                 <div class="logo">
                 <img src="images/logo.png" alt="a yellow logo with three stars">
                 </div>
-                
+
                 <nav>
                     <a class="active yellow-button" href="#home">Home</a>
                     <a href="#about">About Us</a>
@@ -59,6 +59,7 @@
                     </form>
                 </nav>
             </div>
+        </header>
 
             <!-- <form id="search" action="search"></form> -->
 
@@ -73,7 +74,7 @@
                             <button class="connect" type="button">Connect with us<span>&#9654;</span></button>
                         </article>
             </section>
-        </header>
+        
 
         <!-- I'm honestly confused about which box I should be using for any of these. <div> <artcile> <section>? -->
         <!-- I asked the copilot chat: when should i put things in <div> and when should i put things in <article> and it explained: "In index.html, the “About Us” section is more like a page section than an independent article Simple rule
@@ -156,11 +157,13 @@
         <!-- Our Vision -->
 <!-- I'm back 12/15, and I wrote somewhere else that Ana did her hero section as a flex grid, so i think im going to try that for this sectin and the hero section. -->
         <section class="our-vision">
-            <h2>Our Vision</h2>
             <img src="images/vision.jpg" alt="a blue background with paper boats">
-            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti distinctio, quidem omnis, aliquid ab quae officiis consectetur tenetur vitae inventore dolore quisquam dolorum! Qui, ducimus magnam quia perferendis voluptate nesciunt.</p>
-            <button type="button" class="learn-more">Learn More<span>&#9654;</span></button>
-<!-- span in inline, div is a block -->
+                <div vision-text>
+                    <h2>Our Vision</h2>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti distinctio, quidem omnis, aliquid ab quae officiis consectetur tenetur vitae inventore dolore quisquam dolorum! Qui, ducimus magnam quia perferendis voluptate nesciunt.</p>
+                    <button type="button" class="learn-more">Learn More<span>&#9654;</span></button>
+                </div>
+                        <!-- span in inline, div is a block -->
         </section>
 
         <!-- Our Team  -->

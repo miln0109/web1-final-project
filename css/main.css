@@ -364,21 +364,33 @@ nav form {
 /* I feel like a bit of a silly goose, can we just do that at the top of the page? je suis une imbécile */
 
 .our-vision {
-    display: flex;
-    flex-direction: column;
-    background-image: url(/web1-final-project/images/vision.jpg);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    padding: 5rem 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+	width: 100%;
+}
+
+.our-vision :nth-child(1){
+	grid-column: 1/-1;
+	grid-row: 1/-1;
+	width: 100%;
+}
+
+.our-vision :nth-child(2){
+	grid-column: 1/-1;
+	grid-row: 1/-1;
+	
+}
 
     /* you know i dont think i need the no repeate with flex.  */
     /* it turns out yes. */
-    /* my image is to wide. */
-}
+    /* my image is to0 wide. */
+	/* img going to make it a grid like hero */
+
 
 .our-vision h2 {
-    font-size: 5rem;
+    /* font-size: 5=rem; */
+	/* something earlierr in the css was making the h2 not cascade down here, its fixed now */
     color: #fff;
 }
 
@@ -389,9 +401,9 @@ nav form {
 
 .learn-more {
     align-self: flex-start;
-    background: transparent;
+    background: rgba(0, 0, 0,0.5);
     color: #ffff;
-    border-color: #c78c06;
+    border-color: 1px  #c78c06 solid;
     padding: 1rem 1rem;
 }
 
