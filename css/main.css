@@ -571,7 +571,7 @@ nav form {
 .contact-box form {
     display: flex;
     flex-direction: column;
-	width: 50%;
+	width: 100%;
     /* padding: 1rem; */
     gap: .5rem;
 }
@@ -639,7 +639,7 @@ nav form {
 .location iframe {
     display: block;
     width: 100%;
-    height: 100%;
+    /* height: 100%; */
 }
 
 
