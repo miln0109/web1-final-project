@@ -727,25 +727,40 @@ nav form {
 
 	.team-members {
 		display: grid;
-		grid-template-columns: 1fr 1fr;
+		grid-template-columns: 1fr 1fr 1fr 1fr;
+		grid-template-rows: 1fr 1fr 1fr 1fr;
+		gap: 0;
 	}
 
-	.team-john {
-		grid-column: 2;
-		grid-row: 1;
+	.john {
+		grid-column: 1/3;
+		grid-row: 1/3;
 
 	}
 
-	.team-bob{
-		grid-column: 1;
-		grid-row: 2;
-	}
+.john-info {
+	grid-column: 3/5;
+	grid-row: 1/3;
+
 }
+
+	.bob {
+		grid-column: 3/5;
+		grid-row: 3/5;
+	}
+
+.bob-info {
+	grid-column: 1/3;
+	grid-row: 3/5;
+}
+}
+
+/* ugggghhhhh im so tired. i really am tempted to prompt the ai:  take this chunk of html and put it into a 4x4 flex grid layout where each image sits diagnoally from each other. */
 /* /* uhhhh i dont remember how to do a grid that isnt nth child. feels silly to do that for something that in theory should be 4 boxes total. ive edited my html to put everything in its own div. */
 	
 
 
-/* 12/15 congratulations to me there are no erros and my css is valid! now i face aan ethical dileemma. do i use the ai to help me fix the spots that have been invading my literal dreams? yes for the past four nights i have had dreams about trying to code this gosh darn website. bonus, the classical definition of of dilemma is a choice between two unsatisfactory options which is so real. it is unsatisfactory to me to have these errors persist, but also for me to cave into the allure that is using ai to solve my propblems. the biggest thing in favour of using copilot or whatever the thing is, is that i have 27 hours until this is due and i still need to do the media query*/
+/* 12/15 congratulations to me there are no erros and my css is valid! now i face aan ethical dileemma. do i use the ai to help me fix the spots that have been invading my literal dreams? yes for the past four nights i have had dreams about trying to code this gosh darn website. bonus, the classical definition of of dilemma is a choice b/etween two unsatisfactory options which is so real. it is unsatisfactory to me to have these errors persist, but also for me to cave into the allure that is using ai to solve my propblems. the biggest thing in favour of using copilot or whatever the thing is, is that i have 27 hours until this is due and i still need to do the media query*/
 
 /* I'm putting this promt note down here so that it doesnt clutter up my current work space: I asked copilot to help me understand em, rem, padding, margin and gap. Gap is just a flex/flexbox/grid thing from what i understand now and this is what it told me in regards to rem, em etc :Therefore:
 
