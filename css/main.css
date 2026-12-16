@@ -172,10 +172,12 @@ img {
 ******************************************************************************** */
 
 /* ive opted to leave it for now. im so close i can taste it, and i want to get it done tonight, so that i can tinker with it tomorrow and have it mostly solid for wendesday */
-
+.all-together {
+    /* background-color: #222; */
+}
 
 .logo {
-    width: 100%;
+    /* width: 100%; */
 	display: flex;
 	align-self: flex-start;
     background-color: #c78c06;
@@ -186,6 +188,7 @@ img {
 .logo img {
 	width: 100px;
     display: block;
+    background-color: #c78c06;
     gap: 1rem;
 }
 
@@ -196,7 +199,7 @@ nav {
     flex-direction: column;
     align-items: center;
     width: 100%;
-    background-color: #222;
+    /* background-color: #222; */
 }
 
 nav a {
@@ -243,6 +246,7 @@ nav form {
 .welcome-box {
     background-color: rgba(0, 0, 0,0.5);
     position: relative;
+    padding: 1rem;
    
     
 }
@@ -403,7 +407,7 @@ nav form {
 .our-vision {
     background-image: url(../images/vision.jpg);
     padding: 2rem;
-    background-image: ;
+    /* background-image: ; */
 }
 
 
@@ -496,13 +500,13 @@ nav form {
 .team-john {
     display: flex;
     flex-direction: column;
-    padding: 1;
+    /* padding: 1; */
 }
 
 .team-bob {
 	display: flex;
 	flex-direction: column;
-	padding: 1;
+	/* padding: 1; */
 }
 /* i think im going to seperate the text from the images, i cant seem to get the image to stretch across without making the text funky or loosing the white gap between them */
 
