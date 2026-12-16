@@ -128,11 +128,6 @@ table {
     grid-template-columns: auto;
 }
 
-body {
-    font-family: "Open Sans",sans-serif;
-    font-size: 16px;
-}
-
 h1 {
     font-size: 2.5rem;
     font-weight: 600;
@@ -162,6 +157,10 @@ p {
     /*  1.875 * 16 = 30px  */
 }
 
+img {
+	width: 100%
+}
+
 
 /* *******************************************************************************
                                     Navigation
@@ -169,20 +168,10 @@ p {
 
 /* ive opted to leave it for now. im so close i can taste it, and i want to get it done tonight, so that i can tinker with it tomorrow and have it mostly solid for wendesday */
 
-.nav {
-    display: flex;
-    flex-direction: column;
-    background-color: #222;
-    padding: 1rem;
-}
-
-.nav img {
-    align-self: start;
-    background-color: #c78c06;
-    padding: 1rem 1rem;
-}
 
 .logo {
+	display: flex;
+	align-self: flex-start;
     background-color: #c78c06;
     padding: 1rem;
 }
@@ -230,7 +219,8 @@ nav form {
     display: grid;
     grid-template-columns: 1fr;
 	grid-template-rows: 1fr;
-	z-index: auto;
+	width: 100%;
+	height: 100%;
 
 }
 
@@ -304,6 +294,9 @@ nav form {
     padding: 1rem;
 }
 
+.about-us img {
+	width: 100%;
+}
 /* What i had previously written was: flex-direction: wo-reverse. and i think that was because i had my webpaged streched more. it wasnt working now that my live port is 1/3 of my screen to emulate a mobile setup. so i guess ill save that for my moible query*/
 
 
@@ -505,6 +498,7 @@ nav form {
     flex-direction: column;
     padding: 1rem;
     gap: 1rem;
+	width: 100%;
 	/* prompt: ow do i remove the exapandable button in the text area, and it was so simple. like im annoyed i didnt just think of that
 	 */
     resize: none;
@@ -513,7 +507,7 @@ nav form {
 .contact-box form {
     display: flex;
     flex-direction: column;
-
+	width: 100%;
     /* padding: 1rem; */
 
     gap: .5rem;
