@@ -656,7 +656,56 @@ nav form {
     color:#c78c06;
 }
 
-/* 12/15 congratulations to me there are no erros and my css is valid! now i face aan ethical dileemma. do i use the ai to help me fix the spots that have been invadiny my literal dreams? yes for the past four nights i have had dreams about trying to code this gosh darn website. bonus, the classical definition of of dilemma is a choice between two unsatisfactory options which is so real. it is unsatisfactory to me to have these errors persist, but also for me to cave into the allure that is using ai to solve my propblems. the biggest thing in favour of using copilot or whatever the thing is, is that i have 27 hours until this is due and i still need to do the media query*/
+/* *******************************************************************************
+                                    Media Querries
+******************************************************************************** */
+
+/* so for the media queries, i need to change the nav, layout the serivces in a 2 on top 3 on bottom, mix/match the images and bios of the teman and then bring the message/location to be beside each other leaving the hours to stretch across the bottom */
+
+@media screen and (min-width: 760px) {
+	nav {
+		display: flex;
+		flex-direction: row;
+		padding: 1rem;
+	}
+
+	.logo {
+		/* i need to bring the logo down to sit inline with the rest of the nav */
+	}
+}
+
+@media screen and (min-width: 760px) {
+	.our-services .stack {
+		display: grid;
+		grid-template-columns: repeat(6,1fr);
+	}
+/* i wanted to cry because nothing was working and then i saw a typo that said "repeaat" je suis ded and now im actually crying because its working..kinda video is chunky but its fine its fine. oh my god it was chuhnky because i copied and pasted the frist nth child which was a span 3 and i changed the chhild but not the span now im really crying its WORKINGGGG*/
+	.our-services .stack :nth-child(1) {
+		grid-column: span 3;
+	}
+
+	.our-services .stack :nth-child(2) {
+		grid-column: span 3;
+	}
+
+	.our-services .stack :nth-child(3) {
+		grid-column: span 2;
+	}
+
+	.our-services .stack :nth-child(4) {
+		grid-column: span 2;
+	}
+
+	.our-services .stack :nth-child(5) {
+		grid-column: span 2;
+	}
+
+	.our-services .stack :nth-child(6) {
+		grid-column: span 2;
+	}
+}
+
+/* 12/15 congratulations to me there are no erros and my css is valid! now i face aan ethical dileemma. do i use the ai to help me fix the spots that have been invading my literal dreams? yes for the past four nights i have had dreams about trying to code this gosh darn website. bonus, the classical definition of of dilemma is a choice between two unsatisfactory options which is so real. it is unsatisfactory to me to have these errors persist, but also for me to cave into the allure that is using ai to solve my propblems. the biggest thing in favour of using copilot or whatever the thing is, is that i have 27 hours until this is due and i still need to do the media query*/
 
 /* I'm putting this promt note down here so that it doesnt clutter up my current work space: I asked copilot to help me understand em, rem, padding, margin and gap. Gap is just a flex/flexbox/grid thing from what i understand now and this is what it told me in regards to rem, em etc :Therefore:
 
