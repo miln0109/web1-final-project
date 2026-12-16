@@ -176,6 +176,10 @@ img {
     padding: 1rem;
 }
 
+.logo img {
+	width: 100px;
+}
+
 /* i was having (still am) having issues with the bleed. so i went back and added a class for the logo image to give it a background */
 
 nav {
