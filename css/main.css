@@ -532,7 +532,6 @@ nav form {
     flex-direction: column;
 	width: 100%;
     /* padding: 1rem; */
-
     gap: .5rem;
 }
 
@@ -553,6 +552,12 @@ nav form {
     text-align: left;
 }
 
+.contact {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
 .send-button {
     align-self: flex-start;
     background-color: #222;
@@ -566,7 +571,7 @@ nav form {
     color: #222;
 }
 
-/* Hello! Baby is at my sisters, kid is at my BFF's, husband is out doing a Dune marathon, its just me and loenly me working away now. Everything takes so gosh darn long. Is it because I'm already too old to be learning new tricks quickly? Is it because I'm sleep deprevied from having a baby? Has my sweater been inside out all morning and no one told me? Anyway. Picking up where I left off, I continue to crawl upwards. Its time to put my big girl pants on and just do it. Nike. Micheal Scott. */
+/* 13/12 Hello! Baby is at my sisters, kid is at my BFF's, husband is out doing a Dune marathon, its just me and loenly me working away now. Everything takes so gosh darn long. Is it because I'm already too old to be learning new tricks quickly? Is it because I'm sleep deprevied from having a baby? Has my sweater been inside out all morning and no one told me? Anyway. Picking up where I left off, I continue to crawl upwards. Its time to put my big girl pants on and just do it. Nike. Micheal Scott. */
 
 
 /* *******************************************************************************
@@ -758,7 +763,40 @@ nav form {
 /* ugggghhhhh im so tired. i really am tempted to prompt the ai:  take this chunk of html and put it into a 4x4 flex grid layout where each image sits diagnoally from each other. */
 /* /* uhhhh i dont remember how to do a grid that isnt nth child. feels silly to do that for something that in theory should be 4 boxes total. ive edited my html to put everything in its own div. */
 	
+/* contact us */
 
+/* it is midnight on the due date. 14 hours. theres at least three other students going in today. i hope you take pity on us */
+
+@media screen and (min-width: 760px) {
+	.contact {
+		flex-direction: row;
+		align-items: flex-start;
+		gap: 1rem;
+	}
+
+	.contact-box textarea {
+			width: 90%;
+
+	}
+
+	.contact-box input {
+		width: 90%;
+	}
+
+	.form {
+		flex: 1;
+	}
+	
+	.location {
+		flex: 1;
+	}
+}
+
+/* ***************************************************
+		Here lies my sanity, hopes and dreams 
+				Gone, and forgotten
+			You will be sorely missed.		
+******************************************************/
 
 /* 12/15 congratulations to me there are no erros and my css is valid! now i face aan ethical dileemma. do i use the ai to help me fix the spots that have been invading my literal dreams? yes for the past four nights i have had dreams about trying to code this gosh darn website. bonus, the classical definition of of dilemma is a choice b/etween two unsatisfactory options which is so real. it is unsatisfactory to me to have these errors persist, but also for me to cave into the allure that is using ai to solve my propblems. the biggest thing in favour of using copilot or whatever the thing is, is that i have 27 hours until this is due and i still need to do the media query*/
 
